@@ -24,10 +24,10 @@ LETTER.forEach((line) => {
   $("letterText").appendChild(p);
 });
 
-// Gallery: images/photo1.jpg to images/photo7.jpg
+// Gallery: photo1.jpg to photo7.jpg
 CAPTIONS.forEach((caption, i) => {
   const figure = document.createElement("figure");
-  figure.innerHTML = `<div class="frame"><img src="images/photo${i + 1}.jpg" alt="${caption}"></div><figcaption>${caption}</figcaption>`;
+  figure.innerHTML = `<div class="frame"><img src="photo${i + 1}.jpg" alt="${caption}"></div><figcaption>${caption}</figcaption>`;
   figure.querySelector("img").onerror = (e) => (e.target.parentElement.textContent = `Add photo${i + 1}.jpg`);
   $("photos").appendChild(figure);
 });
